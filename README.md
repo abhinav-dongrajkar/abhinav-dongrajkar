@@ -3,11 +3,8 @@
 <img src="assets/abhinav-hero.svg" alt="Abhinav Dongrajkar — Cloud and DevOps Engineer" width="100%">
 
 [![GitHub](https://img.shields.io/badge/GitHub-abhinav--dongrajkar-701A3D?style=for-the-badge&logo=github&logoColor=F8F0F3)](https://github.com/abhinav-dongrajkar)
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhinav_Dongrajkar-701A3D?style=for-the-badge&logo=linkedin&logoColor=F8F0F3)](https://www.linkedin.com/in/abhinav-dongrajkar-447693405/)
-
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-701A3D?style=for-the-badge&logo=vercel&logoColor=F8F0F3)](https://portfolio-gray-phi-67.vercel.app/)
-
 [![Email](https://img.shields.io/badge/Email-dongrajkarabhinav@gmail.com-701A3D?style=for-the-badge&logo=gmail&logoColor=F8F0F3)](mailto:dongrajkarabhinav@gmail.com)
 
 </div>
