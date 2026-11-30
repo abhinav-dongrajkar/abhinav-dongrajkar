@@ -88,7 +88,8 @@ Explored AWS networking across Mumbai, Northern Virginia, and California through
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/701A3D/abhinav-1818" alt="Abhinav's GitHub contribution graph" width="100%">
+<img src="https://ghchart.rshah.org/701A3D/abhinav-dongrajkar"
+alt="Abhinav's GitHub contribution graph" width="100%">
 
 </div>
 
